@@ -1,0 +1,11 @@
+{
+  "name": "ai-prompts-library",
+  "version": "1.0.0",
+  "description": "Search and browse system prompts from 40+ AI coding tools. Covers Cursor, Windsurf, Claude Code, Devin, Manus, v0, Lovable, VSCode Agent, and more.",
+  "author": {
+    "name": "ai-prompts-library"
+  },
+  "repository": "https://github.com/2233admin/ai-prompts-library",
+  "license": "MIT",
+  "keywords": ["ai-prompts", "system-prompts", "prompt-engineering", "competitive-analysis", "agent-skills"]
+}
